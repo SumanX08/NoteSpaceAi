@@ -2,7 +2,7 @@ import Notebook from "../models/notebook.model.js";
 import Source from "../models/source.model.js";
 import asyncHandler from "../middleware/asyncHandler.js";
 
-// ====================================================
+// ===================================================
 // CREATE NOTEBOOK
 // ====================================================
 
