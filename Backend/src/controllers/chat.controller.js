@@ -12,7 +12,6 @@ import {
 export const askQuestion = asyncHandler(
   async (req, res) => {
 
-    console.log("\n========== CHAT START ==========");
 
     const {
       notebookId,
